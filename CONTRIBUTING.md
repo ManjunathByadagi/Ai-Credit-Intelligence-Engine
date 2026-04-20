@@ -89,7 +89,7 @@ Click on the Fork button.
 
 ### 2️⃣ Clone Your Fork
 
-git clone https://github.com/your-username/uiverse.git
+git clone https://github.com/Arnav-Singh-5080/Ai-Credit-Intelligence-Engine.git
 
 ### 3️⃣ Create a Branch
 
@@ -114,7 +114,7 @@ git push origin feature/your-feature-name
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/ai-credit-intelligence-engine
+git clone https://github.com/Arnav-Singh-5080/Ai-Credit-Intelligence-Engine.git
 cd ai-credit-intelligence-engine
 pip install -r requirements.txt
 streamlit run application.py
